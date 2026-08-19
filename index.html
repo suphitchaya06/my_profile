@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cute Profile Card</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #ff85a1;
+      --secondary: #ffccd5;
+      --accent: #ffd166;
+      --bg: #fff0f3;
+      --text: #4a4e69;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Mitr', sans-serif; }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(circle at 10% 20%, #ffe5ec 0%, #fff0f3 40%, #e8e8e4 100%);
+      padding: 20px;
+    }
+
+    /* การ์ดสไตล์ Glassmorphism ผสม Y2K / Pastel Chic */
+    .card {
+      position: relative;
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      border-radius: 32px;
+      padding: 36px 24px 28px;
+      width: 100%;
+      max-width: 340px;
+      box-shadow: 
+        0 20px 40px rgba(255, 133, 161, 0.15),
+        0 1px 3px rgba(0, 0, 0, 0.05);
+      text-align: center;
+    }
+
+    /* แสตมป์สติกเกอร์ตกแต่ง */
+    .tag-badge {
+      position: absolute;
+      top: -12px;
+      right: 20px;
+      background: var(--accent);
+      color: #723c00;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(255, 209, 102, 0.4);
+      transform: rotate(4deg);
+    }
+
+    /* กรอบรูปพร้อมเอฟเฟกต์ Gradient Ring */
+    .avatar-con {
+      position: relative;
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 16px;
+    }
+
+    .avatar-con::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff85a1, #ffd166, #b8c0ff);
+      z-index: 0;
+    }
+
+    .avatar {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+      z-index: 1;
+    }
+
+    h1 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #22223b;
+      margin-bottom: 2px;
+    }
+
+    .std-id {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: #9a8c98;
+      font-size: 0.82rem;
+      margin-bottom: 20px;
+      font-weight: 400;
+    }
+
+    /* กล่องไอเดียแอปแบบ Neumorphic นุ่มๆ */
+    .idea-card {
+      background: linear-gradient(180deg, #ffffff 0%, #fff5f7 100%);
+      border: 1.5px solid #ffe5ec;
+      border-radius: 20px;
+      padding: 16px 18px;
+      text-align: left;
+      transition: transform 0.2s ease;
+    }
+
+    .idea-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .idea-header {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 6px;
+    }
+
+    .idea-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #4a4e69;
+      margin-bottom: 4px;
+    }
+
+    .idea-desc {
+      font-size: 0.82rem;
+      color: #838596;
+      line-height: 1.5;
+      font-weight: 300;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="tag-badge">STUDENT ✦</div>
+
+    <div class="avatar-con">
+      <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300" alt="Avatar">
+    </div>
+
+    <h1> Suphitchaya Puttala</h1>
+    <div class="std-id">ID: 6823765596</div>
+
+    <div class="idea-card">
+      <div class="idea-header">
+        <span>🥗</span> PROJECT 
+      </div>
+      <div class="idea-title"> สั่งข้าวในมหาลัย </div>
+      <p class="idea-desc">สามารถสั่งอาหารในมหาลัยได้ทันที</p>
+    </div>
+  </div>
+
+</body>
+</html>
